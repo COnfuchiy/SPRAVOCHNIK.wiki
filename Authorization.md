@@ -1,6 +1,6 @@
 **Authorization** is represented by JWT tokens. 
 
-Аor authorization use POST `/auth` request.  
+For authorization use POST `/auth` request.  
 
 #### Required POST data
 
