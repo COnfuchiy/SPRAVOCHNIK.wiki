@@ -15,7 +15,19 @@ The request body **MUST** be as follows:
 ```
 
 #### Required headers  
-`Content-type: application/x-www-form-urlencoded; charset=UTF-8`
+`Content-type: application/json; charset=UTF-8`
+***
+```http request
+POST /api/1.1/registry HTTP/1.1
+Host: https://example.ru
+Content-Type: application/json; charset=UTF-8
+Content-Length: 51
+
+{
+    "userLogin":"123",
+    "userPassword":"123"
+}
+```
 #### Success response
 ```json
 {
