@@ -142,13 +142,46 @@ Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
 ***
-### Create node 
+### Create directory node 
 
 **Method**: POST
 
 **Request URL**: `/nodes` 
 
 Parametrs: None
+
+**Request body**: 
+
+```json
+{
+    "nodeName": "Yuri",
+    "nodeLastName": "Gagarin",
+    "nodePatronymic": "Alekseevich",
+    "nodeCompany": "SSSR",
+    "nodePhone": "663362",
+    "nodeEmail": "-",
+    "isPublic": true
+}
+```
+**Required field**: `nodePhone`, `isPublic`
+
+#### Response data
+
+See [Nodes](https://github.com/COnfuchiy/SPRAVOCHNIK#nodes)
+
+#### Example
+```http request
+POST /api/1.1/nodes HTTP/1.1
+Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
+Host: http://example.com
+```
+### Update directory node by id
+
+**Method**: PATCH
+
+**Request URL**: `/nodes/{id}` 
+
+Parametrs: `Id`(integer)
 
 **Request body**: 
 
@@ -170,7 +203,7 @@ See [Nodes](https://github.com/COnfuchiy/SPRAVOCHNIK#nodes)
 
 #### Example
 ```http request
-POST /api/1.1/nodes HTTP/1.1
+PATCH /api/1.1/nodes/32 HTTP/1.1
 Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
