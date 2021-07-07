@@ -17,7 +17,7 @@ Host: http://example.com
 
 **Request URL**: `/users/{Id}` 
 
-Parametrs: Id(integer)
+Parametrs: `Id`(integer)
 
 **NOTE** `Id = 0` refer to the current (authorized) user 
 
@@ -25,7 +25,7 @@ Parametrs: Id(integer)
 
 #### Response data
 
-See [User](https://github.com/COnfuchiy/SPRAVOCHNIK#user)
+See [Users](https://github.com/COnfuchiy/SPRAVOCHNIK#user)
 
 #### Example
 ```http request
@@ -44,13 +44,13 @@ Parametrs: None
 
 **Request URL with pagination**: `/users?page[size]={pageSize}&page[num]={pageNum}`
 
-Parametrs: pageSize(integer), pageNum(integer)
+Parametrs: `pageSize`(integer), `pageNum`(integer)
 
 **Request body**: None
 
 #### Response data
 
-See [User](https://github.com/COnfuchiy/SPRAVOCHNIK#user)
+See [Users](https://github.com/COnfuchiy/SPRAVOCHNIK#user)
 
 #### Example
 ```http request
@@ -65,7 +65,7 @@ Host: http://example.com
 
 **Request URL**: `/users/{Id}` 
 
-Parametrs: Id(integer) 
+Parametrs: `Id`(integer) 
 
 **Use only `Id = 0`!**
 
@@ -90,7 +90,7 @@ Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
 ***
-### GET all current user nodes
+### Get all current user directory nodes
 
 **Method**: GET
 
@@ -98,19 +98,79 @@ Host: http://example.com
 
 Parametrs: None
 
-**Request URL with pagination**: `/users?page[size]={pageSize}&page[num]={pageNum}`
+**Request URL with pagination**: `/nodes?page[size]={pageSize}&page[num]={pageNum}`
 
-Parametrs: pageSize(integer), pageNum(integer)
+Parametrs: `pageSize`(integer), `pageNum`(integer)
 
 **Request body**: None
 
 #### Response data
 
-None
+See [Nodes](https://github.com/COnfuchiy/SPRAVOCHNIK#nodes)
 
 #### Example
 ```http request
-PATCH /api/1.1/users/12 HTTP/1.1
+GET /api/1.1/nodes HTTP/1.1
+Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
+Host: http://example.com
+```
+***
+### Get directory node by Id
+
+**Method**: GET
+
+**Request URL**: `/nodes/{Id}` 
+
+**You can only get a post if it is public or owned by the current user**
+
+Parametrs: `Id`(integer)
+
+**Request URL with pagination**: `/nodes?page[size]={pageSize}&page[num]={pageNum}`
+
+Parametrs: `pageSize`(integer), `pageNum`(integer)
+
+**Request body**: None
+
+#### Response data
+
+See [Nodes](https://github.com/COnfuchiy/SPRAVOCHNIK#nodes)
+
+#### Example
+```http request
+GET /api/1.1/nodes/42 HTTP/1.1
+Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
+Host: http://example.com
+```
+***
+### Create node 
+
+**Method**: POST
+
+**Request URL**: `/nodes` 
+
+Parametrs: None
+
+**Request body**: 
+
+```json
+{
+    "nodeName": "Yuri",
+    "nodeLastName": "Gagarin",
+    "nodePatronymic": "Alekseevich",
+    "nodeCompany": "SSSR",
+    "nodePhone": "663362",
+    "nodeEmail": "-",
+    "isPublic": true
+}
+```
+
+#### Response data
+
+See [Nodes](https://github.com/COnfuchiy/SPRAVOCHNIK#nodes)
+
+#### Example
+```http request
+POST /api/1.1/nodes HTTP/1.1
 Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
