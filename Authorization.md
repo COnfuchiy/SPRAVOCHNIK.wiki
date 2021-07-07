@@ -13,9 +13,21 @@ The request body **MUST** be as follows:
     "userPassword":"user_password_here"
 }
 ```
-
 #### Required headers  
 `Content-type: application/x-www-form-urlencoded; charset=UTF-8`
+***
+#### Example raw request
+```http request
+POST /api/1.1/auth HTTP/1.1
+Host: https://example.ru
+Content-Type: application/json
+Content-Length: 51
+
+{
+    "userLogin":"123",
+    "userPassword":"123"
+}
+```
 #### Success response
 ```json
 {
