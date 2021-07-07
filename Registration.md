@@ -16,6 +16,7 @@ The request body **MUST** be as follows:
 
 #### Required headers  
 `Content-type: application/json; charset=UTF-8`
+#### Example raw request
 ***
 ```http request
 POST /api/1.1/registry HTTP/1.1
