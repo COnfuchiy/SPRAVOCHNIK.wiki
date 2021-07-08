@@ -42,7 +42,7 @@ Host: http://example.com
 
 Parametrs: None
 
-**Request URL with pagination**: `/users?page[size]={pageSize}&page[num]={pageNum}`
+**Request URL with pagination**: `/users?pageSize={pageSize}&pageNum={pageNum}`
 
 Parametrs: `pageSize`(integer), `pageNum`(integer)
 
@@ -98,7 +98,7 @@ Host: http://example.com
 
 Parametrs: None
 
-**Request URL with pagination**: `/nodes?page[size]={pageSize}&page[num]={pageNum}`
+**Request URL with pagination**: `/nodes?pageSize={pageSize}&pageNum={pageNum}`
 
 Parametrs: `pageSize`(integer), `pageNum`(integer)
 
@@ -240,7 +240,7 @@ Host: http://example.com
 
 Parametrs: None
 
-**Request URL with pagination**: `/nodes/public?page[size]={pageSize}&page[num]={pageNum}`
+**Request URL with pagination**: `/nodes/public?pageSize={pageSize}&pageNum={pageNum}`
 
 Parametrs: `pageSize`(integer), `pageNum`(integer)
 
@@ -267,7 +267,7 @@ Host: http://example.com
 
 Parametrs: `Id`(integer)
 
-**Request URL with pagination**: `/nodes/{Id}/addresses?page[size]={pageSize}&page[num]={pageNum}`
+**Request URL with pagination**: `/nodes/{Id}/addresses?pageSize={pageSize}&pageNum={pageNum}`
 
 Parametrs: `pageSize`(integer), `pageNum`(integer)
 
