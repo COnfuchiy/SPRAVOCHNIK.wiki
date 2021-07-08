@@ -1,6 +1,6 @@
 For registration use POST `/registry` request.  
 
-If the user already exists, an exception will be raised
+If the user already exists, an exception will be thrown
 
 #### Required POST data
 
