@@ -54,7 +54,7 @@ See [Users](https://github.com/COnfuchiy/SPRAVOCHNIK#user)
 
 #### Example
 ```http request
-GET /api/1.1/users?page[size]=4&page[num]=12 HTTP/1.1
+GET /api/1.1/users?pageSize=4&pageNum=12 HTTP/1.1
 Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
@@ -310,7 +310,7 @@ Host: http://example.com
 
 **Method**: POST
 
-**Request URL**: `/addresses?node[Id]={Id}` 
+**Request URL**: `/addresses/nodes/{Id}` 
 
 Parametrs: `Id`(integer)
 
@@ -336,7 +336,7 @@ See [Addresses](https://github.com/COnfuchiy/SPRAVOCHNIK#addresses)
 
 #### Example
 ```http request
-POST /api/1.1/addresses?node[Id]=12 HTTP/1.1
+POST /api/1.1/addresses/nodes/{Id} HTTP/1.1
 Authorization: Bearer xNJBJKbB4356VBKJbbhgsegfousv94wgfuisgyufgYFyiFuyFVIUOfiyFG
 Host: http://example.com
 ```
